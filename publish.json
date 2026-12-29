@@ -1,0 +1,21 @@
+{
+  "availability": "demo_only",
+  "forms": [
+    "web_app"
+  ],
+  "private_hosts": [],
+  "project": "Ballroom Dance Journal",
+  "public_urls": {
+    "demo": null,
+    "docs": null,
+    "interactive": null,
+    "site": null
+  },
+  "section": {
+    "blurb": "Ballroom Dance Journal \u2014 a black-and-white, photo-forward personal website template for documenting an adult ballroom dance journey: milestones, dances and progress, events and performances, a gallery, and goals. Demo only: the name, milestones, events, levels, and photos are fictional placeholders.",
+    "family_visible": false,
+    "group": "projects",
+    "include": true
+  },
+  "status": "public"
+}
